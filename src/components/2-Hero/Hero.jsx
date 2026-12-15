@@ -53,7 +53,7 @@ const Hero = () => {
         </motion.h1>
 
         <p className='sub-title'>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit...
+         Web Developer...
         </p>
 
         <div className="icons flex">

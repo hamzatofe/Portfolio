@@ -50,7 +50,7 @@ const Contact = () => {
       </h1>
 
       <p className="sub-title">
-        Contact Lorem ipsum dolor sit amet consectetur...
+        Contact Now...
       </p>
 
       <div className="flex" style={{ justifyContent: "space-between" }}>
