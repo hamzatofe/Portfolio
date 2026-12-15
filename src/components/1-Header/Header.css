@@ -161,4 +161,4 @@ header .fixed ul.modal li:first-child {
 }
 ul a { display: inline-block; transition: color 0.3s, transform 0.3s; }
 
-@keyframes headerDrop { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes headerDrop { from { opacity: 0; } to { opacity: 1; } }
